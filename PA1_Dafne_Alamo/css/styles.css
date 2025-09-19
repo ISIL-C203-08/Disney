@@ -1,0 +1,35 @@
+
+body {
+  padding-top: 72px;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f8f9fa;
+}
+
+header.bg-primary {
+  background: linear-gradient(90deg, #0d9dfd 0%, #10f2f2 100%);
+}
+
+.card img {
+  height: 240px;
+  object-fit: cover;
+}
+
+.card .card-body {
+  min-height: 140px;
+}
+
+.carousel-item img {
+  height: 80vh;
+  object-fit: cover;
+}
+
+.carousel-caption h5 {
+  font-size: 2rem;
+  font-weight: bold;
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7);
+}
+
+.carousel-caption p {
+  font-size: 1.2rem;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.7);
+}
